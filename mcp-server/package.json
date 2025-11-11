@@ -1,0 +1,25 @@
+{
+  "name": "recipe-api-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server providing access to Recipe API",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "recipe-api-mcp": "./index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "recipe", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2"
+  }
+}

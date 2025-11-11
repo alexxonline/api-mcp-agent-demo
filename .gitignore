@@ -3,4 +3,16 @@ node_modules/
 .env
 .DS_Store
 npm-debug.log
-fast-agent-secrets.yaml
+fastagent.secrets.yaml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.envrc
+.uv/
+dist/
+build/
+*.egg-info/
+
