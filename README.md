@@ -1,6 +1,12 @@
-# Recipe API
+# Recipes MCP Server + Fast-Agent Demo
 
-A simple REST API for managing recipes built with Node.js, Express, and SQLite.
+This is a demonstration of a Model Context Protocol (MCP) server that connects to a local Recipe API and exposes it via stdio to an AI agent running the fast-agent framework.
+
+## Architecture
+
+- **Local API**: A simple REST API for managing recipes built with Node.js, Express, and SQLite
+- **MCP Server**: TypeScript-based MCP server (in `mcp-server/`) that wraps the Recipe API
+- **Fast-Agent**: Python-based AI agent (in `fast-agent/`) that interacts with the MCP server via stdio
 
 ## Installation
 
