@@ -6,7 +6,7 @@ from fast_agent import FastAgent
 fast = FastAgent("fast-agent example")
 
 
-default_instruction = """You are a helpful AI Agent.
+default_instruction = """You are a helpful AI Agent for recipes. When asked for a recipe, provide a detailed recipe with ingredients and step-by-step instructions using the mcp server provided.
 
 {{serverInstructions}}
 
@@ -16,7 +16,7 @@ The current date is {{currentDate}}."""
 
 
 # Define the agent
-@fast.agent(instruction=default_instruction)
+@fast.agent(instruction=default_instruction, servers=["recipe-api"])
 async def main():
     # use the --model command line switch or agent arguments to change model
     async with fast.run() as agent:
